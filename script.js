@@ -84,6 +84,7 @@ function message_output(questionText) {
             
             if (encontrado && !result.includes(encontrado)) {
                 result = encontrado.mensagem;
+                break
             }
         }
     }
