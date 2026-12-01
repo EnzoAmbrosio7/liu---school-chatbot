@@ -1,20 +1,40 @@
 
 [
   {
+    "fator": "aluno",
+    "mensagem": "Os alunos são parte fundamental da comunidade escolar. Nossa escola busca oferecer um ambiente adequado para o aprendizado de 768 alunos, desde o Ensino Fundamental até o Ensino Médio."
+  },
+  {
     "fator": "alunos",
     "mensagem": "Os alunos são parte fundamental da comunidade escolar. Nossa escola busca oferecer um ambiente adequado para o aprendizado de 768 alunos, desde o Ensino Fundamental até o Ensino Médio."
+  },
+  {
+    "fator": "aula",
+    "mensagem": "Em nossa escola, as aulas são planejadas para promover o aprendizado. Elas são ministradas por professores qualificados e seguem o currículo estabelecido pela instituição, abrangendo as seguintes disciplinas: Matemática, Português, História, Geografia, Ciências Gerais, Inglês, Educação Física, Artes, STEAM e Robótica."
   },
   {
     "fator": "aulas",
     "mensagem": "Em nossa escola, as aulas são planejadas para promover o aprendizado. Elas são ministradas por professores qualificados e seguem o currículo estabelecido pela instituição, abrangendo as seguintes disciplinas: Matemática, Português, História, Geografia, Ciências Gerais, Inglês, Educação Física, Artes, STEAM e Robótica."
   },
   {
+    "fator": "professor",
+    "mensagem": "Nossos professores são profissionais capacitados que orientam os alunos em seu processo de aprendizagem, promovendo o desenvolvimento acadêmico e pessoal."
+  },
+  {
     "fator": "professores",
     "mensagem": "Nossos professores são profissionais capacitados que orientam os alunos em seu processo de aprendizagem, promovendo o desenvolvimento acadêmico e pessoal."
   },
   {
+    "fator": "materia",
+    "mensagem": "Nossa escola oferece diversas disciplinas, incluindo Matemática, Português, História, Geografia, Ciências Gerais, Inglês, Educação Física, Artes, STEAM e Robótica. Cada matéria contribui para a formação e o desenvolvimento dos estudantes."
+  },
+  {
     "fator": "materias",
     "mensagem": "Nossa escola oferece diversas disciplinas, incluindo Matemática, Português, História, Geografia, Ciências Gerais, Inglês, Educação Física, Artes, STEAM e Robótica. Cada matéria contribui para a formação e o desenvolvimento dos estudantes."
+  },
+  {
+    "fator": "ano",
+    "mensagem": "A escola organiza os estudantes em diferentes anos escolares, de acordo com a etapa de ensino: Ensino Fundamental I (1º ao 5º ano), Ensino Fundamental II (6º ao 9º ano) e Ensino Médio (1º ao 3º ano)."
   },
   {
     "fator": "anos",
@@ -29,6 +49,10 @@
     "mensagem": "Nossa escola é um ambiente dedicado à educação, ao desenvolvimento pessoal, à convivência e à construção do conhecimento, buscando oferecer uma formação de qualidade para todos os estudantes."
   },
   {
+    "fator": "estudante",
+    "mensagem": "Os estudantes participam das atividades escolares, desenvolvem conhecimentos e habilidades e constroem sua formação acadêmica e pessoal."
+  },
+  {
     "fator": "estudantes",
     "mensagem": "Os estudantes participam das atividades escolares, desenvolvem conhecimentos e habilidades e constroem sua formação acadêmica e pessoal."
   },
@@ -37,8 +61,20 @@
     "mensagem": "A formatura é uma cerimônia que celebra a conclusão de uma etapa de ensino, do Ensino Fundamental ao Ensino Médio. As cerimônias acontecem em dezembro, na quadra da escola."
   },
   {
+    "fator": "formaturas",
+    "mensagem": "A formatura é uma cerimônia que celebra a conclusão de uma etapa de ensino, do Ensino Fundamental ao Ensino Médio. As cerimônias acontecem em dezembro, na quadra da escola."
+  },
+  {
+    "fator": "evento",
+    "mensagem": "Os eventos escolares promovem integração, cultura, aprendizagem e participação da comunidade, proporcionando momentos de interação e experiências aos estudantes."
+  },
+  {
     "fator": "eventos",
     "mensagem": "Os eventos escolares promovem integração, cultura, aprendizagem e participação da comunidade, proporcionando momentos de interação e experiências aos estudantes."
+  },
+  {
+    "fator": "prova",
+    "mensagem": "As provas são instrumentos de avaliação utilizados para verificar os conhecimentos adquiridos pelos estudantes e acompanhar seu desempenho acadêmico."
   },
   {
     "fator": "provas",
@@ -49,8 +85,16 @@
     "mensagem": "O AVALIA SESI é uma avaliação institucional que verifica o desempenho dos estudantes em Língua Portuguesa e Matemática, contribuindo para o acompanhamento da aprendizagem."
   },
   {
+    "fator": "sala",
+    "mensagem": "As salas de aula são espaços destinados às atividades de ensino e aprendizagem. Elas são equipadas com recursos pedagógicos e tecnológicos para apoiar o processo educacional."
+  },
+  {
     "fator": "salas",
     "mensagem": "As salas de aula são espaços destinados às atividades de ensino e aprendizagem. Elas são equipadas com recursos pedagógicos e tecnológicos para apoiar o processo educacional."
+  },
+  {
+    "fator": "tecnologia",
+    "mensagem": "As tecnologias educacionais incluem computadores, projetores, plataformas digitais e outras ferramentas que auxiliam no processo de aprendizagem, tornando as aulas mais dinâmicas e interativas."
   },
   {
     "fator": "tecnologias",
@@ -58,6 +102,10 @@
   },
   {
     "fator": "diretor",
+    "mensagem": "O diretor é responsável pela gestão geral da instituição, acompanhando seu funcionamento, tomando decisões administrativas e coordenando diferentes setores."
+  },
+  {
+    "fator": "diretores",
     "mensagem": "O diretor é responsável pela gestão geral da instituição, acompanhando seu funcionamento, tomando decisões administrativas e coordenando diferentes setores."
   },
   {
@@ -69,6 +117,10 @@
     "mensagem": "A secretaria escolar é responsável pela organização de documentos, matrículas, registros acadêmicos e outros procedimentos administrativos da instituição."
   },
   {
+    "fator": "secretarias",
+    "mensagem": "A secretaria escolar é responsável pela organização de documentos, matrículas, registros acadêmicos e outros procedimentos administrativos da instituição."
+  },
+  {
     "fator": "endereco",
     "mensagem": "Nossa escola está localizada na Rua Antônio Thomaz Pereira, nº 700, no Parque Residencial José Gomes, em Porto Ferreira, São Paulo."
   },
@@ -77,12 +129,24 @@
     "mensagem": "Para entrar em contato com nossa escola, você pode utilizar os seguintes canais oficiais: Telefone: (19) 3581-3969. E-mail: ce334@sesisp.org.br. Também é possível consultar o site institucional do SESI."
   },
   {
+    "fator": "horario",
+    "mensagem": "Os horários de funcionamento e das aulas podem variar conforme a organização escolar. Para consultar os horários atualizados, entre em contato com a secretaria."
+  },
+  {
     "fator": "horarios",
     "mensagem": "Os horários de funcionamento e das aulas podem variar conforme a organização escolar. Para consultar os horários atualizados, entre em contato com a secretaria."
   },
   {
     "fator": "biblioteca",
     "mensagem": "A biblioteca é um espaço dedicado à leitura, à pesquisa e à consulta de materiais que auxiliam no aprendizado e no desenvolvimento intelectual dos estudantes."
+  },
+  {
+    "fator": "bibliotecas",
+    "mensagem": "A biblioteca é um espaço dedicado à leitura, à pesquisa e à consulta de materiais que auxiliam no aprendizado e no desenvolvimento intelectual dos estudantes."
+  },
+  {
+    "fator": "livro",
+    "mensagem": "Os livros são importantes ferramentas de aprendizagem, pesquisa e desenvolvimento da leitura. Eles podem ser encontrados na biblioteca da escola e utilizados pelos estudantes para ampliar seus conhecimentos."
   },
   {
     "fator": "livros",
@@ -97,7 +161,15 @@
     "mensagem": "As tarefas escolares complementam as aulas e ajudam os estudantes a praticar e fixar os conteúdos aprendidos, contribuindo para o desenvolvimento da autonomia e da responsabilidade."
   },
   {
+    "fator": "tarefas",
+    "mensagem": "As tarefas escolares complementam as aulas e ajudam os estudantes a praticar e fixar os conteúdos aprendidos, contribuindo para o desenvolvimento da autonomia e da responsabilidade."
+  },
+  {
     "fator": "quadra",
+    "mensagem": "A quadra esportiva é um espaço destinado à prática de atividades físicas, esportes e outras atividades escolares, incentivando a saúde, a integração e o trabalho em equipe."
+  },
+  {
+    "fator": "quadras",
     "mensagem": "A quadra esportiva é um espaço destinado à prática de atividades físicas, esportes e outras atividades escolares, incentivando a saúde, a integração e o trabalho em equipe."
   },
   {
@@ -105,7 +177,15 @@
     "mensagem": "O refeitório é o espaço destinado à alimentação dos estudantes, proporcionando um ambiente adequado para as refeições durante o período escolar."
   },
   {
+    "fator": "refeitorios",
+    "mensagem": "O refeitório é o espaço destinado à alimentação dos estudantes, proporcionando um ambiente adequado para as refeições durante o período escolar."
+  },
+  {
     "fator": "comida",
+    "mensagem": "A alimentação escolar contribui para o bem-estar e a disposição dos estudantes durante o período de aulas. As refeições são preparadas com atenção por uma equipe especializada em nutrição."
+  },
+  {
+    "fator": "comidas",
     "mensagem": "A alimentação escolar contribui para o bem-estar e a disposição dos estudantes durante o período de aulas. As refeições são preparadas com atenção por uma equipe especializada em nutrição."
   },
   {
@@ -113,12 +193,24 @@
     "mensagem": "O lanche escolar é uma refeição realizada durante o período de aulas. Ele pode incluir opções saudáveis e balanceadas, de acordo com as orientações nutricionais da instituição."
   },
   {
+    "fator": "lanches",
+    "mensagem": "O lanche escolar é uma refeição realizada durante o período de aulas. Ele pode incluir opções saudáveis e balanceadas, de acordo com as orientações nutricionais da instituição."
+  },
+  {
     "fator": "cardapio",
+    "mensagem": "O cardápio escolar apresenta as refeições e opções de alimentação oferecidas pela instituição. Para consultar as opções disponíveis, verifique os comunicados da escola."
+  },
+  {
+    "fator": "cardapios",
     "mensagem": "O cardápio escolar apresenta as refeições e opções de alimentação oferecidas pela instituição. Para consultar as opções disponíveis, verifique os comunicados da escola."
   },
   {
     "fator": "acessibilidade",
     "mensagem": "A acessibilidade busca garantir que todos possam utilizar os espaços e participar das atividades escolares com autonomia, segurança e igualdade de oportunidades."
+  },
+  {
+    "fator": "olimpiada",
+    "mensagem": "As olimpíadas escolares são competições que estimulam o conhecimento, o raciocínio e o desenvolvimento acadêmico dos estudantes. Nossa escola participa de atividades que abrangem áreas como Matemática, Ciências e História."
   },
   {
     "fator": "olimpiadas",
@@ -137,8 +229,16 @@
     "mensagem": "A escola pode melhorar continuamente com a participação dos estudantes. Compartilhe suas sugestões com a coordenação ou com a equipe responsável."
   },
   {
+    "fator": "pai",
+    "mensagem": "Os pais desempenham um papel importante na vida escolar, acompanhando o aprendizado, participando de reuniões e contribuindo para a formação dos estudantes."
+  },
+  {
     "fator": "pais",
     "mensagem": "Os pais desempenham um papel importante na vida escolar, acompanhando o aprendizado, participando de reuniões e contribuindo para a formação dos estudantes."
+  },
+  {
+    "fator": "responsavel",
+    "mensagem": "Os responsáveis podem acompanhar o desempenho escolar, participar de reuniões e manter contato com professores e coordenação para acompanhar o desenvolvimento dos estudantes."
   },
   {
     "fator": "responsaveis",
@@ -146,6 +246,10 @@
   },
   {
     "fator": "familia",
+    "mensagem": "A família é uma importante parceira da escola no processo de aprendizagem e desenvolvimento dos estudantes, contribuindo para sua formação pessoal e acadêmica."
+  },
+  {
+    "fator": "familias",
     "mensagem": "A família é uma importante parceira da escola no processo de aprendizagem e desenvolvimento dos estudantes, contribuindo para sua formação pessoal e acadêmica."
   },
   {
@@ -161,7 +265,158 @@
     "mensagem": "A prática esportiva contribui para o desenvolvimento de habilidades motoras, cooperação, disciplina e trabalho em equipe, além de incentivar hábitos saudáveis."
   },
   {
+    "fator": "esportes",
+    "mensagem": "A prática esportiva contribui para o desenvolvimento de habilidades motoras, cooperação, disciplina e trabalho em equipe, além de incentivar hábitos saudáveis."
+  },
+  {
     "fator": "diploma",
     "mensagem": "O diploma é um documento que certifica oficialmente a conclusão de determinada etapa de ensino ou formação acadêmica."
-  }
+  },
+  {
+    "fator": "diplomas",
+    "mensagem": "O diploma é um documento que certifica oficialmente a conclusão de determinada etapa de ensino ou formação acadêmica."
+  },
+  
+  {"fator":"aluna","mensagem":"Os alunos são parte fundamental da comunidade escolar. Nossa escola busca oferecer um ambiente adequado para o aprendizado de 768 alunos, desde o Ensino Fundamental até o Ensino Médio."},
+  {"fator":"alunas","mensagem":"Os alunos são parte fundamental da comunidade escolar. Nossa escola busca oferecer um ambiente adequado para o aprendizado de 768 alunos, desde o Ensino Fundamental até o Ensino Médio."},
+
+  {"fator":"estudar","mensagem":"Em nossa escola, as aulas são planejadas para promover o aprendizado. Elas são ministradas por professores qualificados e seguem o currículo estabelecido pela instituição, abrangendo as seguintes disciplinas: Matemática, Português, História, Geografia, Ciências Gerais, Inglês, Educação Física, Artes, STEAM e Robótica."},
+  {"fator":"estudo","mensagem":"Em nossa escola, as aulas são planejadas para promover o aprendizado. Elas são ministradas por professores qualificados e seguem o currículo estabelecido pela instituição, abrangendo as seguintes disciplinas: Matemática, Português, História, Geografia, Ciências Gerais, Inglês, Educação Física, Artes, STEAM e Robótica."},
+  {"fator":"estudos","mensagem":"Em nossa escola, as aulas são planejadas para promover o aprendizado. Elas são ministradas por professores qualificados e seguem o currículo estabelecido pela instituição, abrangendo as seguintes disciplinas: Matemática, Português, História, Geografia, Ciências Gerais, Inglês, Educação Física, Artes, STEAM e Robótica."},
+
+  {"fator":"professora","mensagem":"Nossos professores são profissionais capacitados que orientam os alunos em seu processo de aprendizagem, promovendo o desenvolvimento acadêmico e pessoal."},
+  {"fator":"professoras","mensagem":"Nossos professores são profissionais capacitados que orientam os alunos em seu processo de aprendizagem, promovendo o desenvolvimento acadêmico e pessoal."},
+  {"fator":"docente","mensagem":"Nossos professores são profissionais capacitados que orientam os alunos em seu processo de aprendizagem, promovendo o desenvolvimento acadêmico e pessoal."},
+  {"fator":"docentes","mensagem":"Nossos professores são profissionais capacitados que orientam os alunos em seu processo de aprendizagem, promovendo o desenvolvimento acadêmico e pessoal."},
+
+  {"fator":"disciplina","mensagem":"Nossa escola oferece diversas disciplinas, incluindo Matemática, Português, História, Geografia, Ciências Gerais, Inglês, Educação Física, Artes, STEAM e Robótica. Cada matéria contribui para a formação e o desenvolvimento dos estudantes."},
+  {"fator":"disciplinas","mensagem":"Nossa escola oferece diversas disciplinas, incluindo Matemática, Português, História, Geografia, Ciências Gerais, Inglês, Educação Física, Artes, STEAM e Robótica. Cada matéria contribui para a formação e o desenvolvimento dos estudantes."},
+  {"fator":"conteudo","mensagem":"Nossa escola oferece diversas disciplinas, incluindo Matemática, Português, História, Geografia, Ciências Gerais, Inglês, Educação Física, Artes, STEAM e Robótica. Cada matéria contribui para a formação e o desenvolvimento dos estudantes."},
+  {"fator":"conteudos","mensagem":"Nossa escola oferece diversas disciplinas, incluindo Matemática, Português, História, Geografia, Ciências Gerais, Inglês, Educação Física, Artes, STEAM e Robótica. Cada matéria contribui para a formação e o desenvolvimento dos estudantes."},
+
+  {"fator":"serie","mensagem":"A escola organiza os estudantes em diferentes anos escolares, de acordo com a etapa de ensino: Ensino Fundamental I (1º ao 5º ano), Ensino Fundamental II (6º ao 9º ano) e Ensino Médio (1º ao 3º ano)."},
+  {"fator":"series","mensagem":"A escola organiza os estudantes em diferentes anos escolares, de acordo com a etapa de ensino: Ensino Fundamental I (1º ao 5º ano), Ensino Fundamental II (6º ao 9º ano) e Ensino Médio (1º ao 3º ano)."},
+  {"fator":"turma","mensagem":"A escola organiza os estudantes em diferentes anos escolares, de acordo com a etapa de ensino: Ensino Fundamental I (1º ao 5º ano), Ensino Fundamental II (6º ao 9º ano) e Ensino Médio (1º ao 3º ano)."},
+  {"fator":"turmas","mensagem":"A escola organiza os estudantes em diferentes anos escolares, de acordo com a etapa de ensino: Ensino Fundamental I (1º ao 5º ano), Ensino Fundamental II (6º ao 9º ano) e Ensino Médio (1º ao 3º ano)."},
+
+  {"fator":"matricular","mensagem":"A matrícula é o processo de inscrição de um estudante na instituição, realizado no mês de outubro. Para obter mais informações sobre documentos e procedimentos, consulte a secretaria escolar."},
+  {"fator":"matriculado","mensagem":"A matrícula é o processo de inscrição de um estudante na instituição, realizado no mês de outubro. Para obter mais informações sobre documentos e procedimentos, consulte a secretaria escolar."},
+  {"fator":"matriculada","mensagem":"A matrícula é o processo de inscrição de um estudante na instituição, realizado no mês de outubro. Para obter mais informações sobre documentos e procedimentos, consulte a secretaria escolar."},
+  {"fator":"matriculados","mensagem":"A matrícula é o processo de inscrição de um estudante na instituição, realizado no mês de outubro. Para obter mais informações sobre documentos e procedimentos, consulte a secretaria escolar."},
+  {"fator":"matriculadas","mensagem":"A matrícula é o processo de inscrição de um estudante na instituição, realizado no mês de outubro. Para obter mais informações sobre documentos e procedimentos, consulte a secretaria escolar."},
+  {"fator":"matriculas","mensagem":"A matrícula é o processo de inscrição de um estudante na instituição, realizado no mês de outubro. Para obter mais informações sobre documentos e procedimentos, consulte a secretaria escolar."},
+
+  {"fator":"escolas","mensagem":"Nossa escola é um ambiente dedicado à educação, ao desenvolvimento pessoal, à convivência e à construção do conhecimento, buscando oferecer uma formação de qualidade para todos os estudantes."},
+  {"fator":"escolar","mensagem":"Nossa escola é um ambiente dedicado à educação, ao desenvolvimento pessoal, à convivência e à construção do conhecimento, buscando oferecer uma formação de qualidade para todos os estudantes."},
+  {"fator":"escolares","mensagem":"Nossa escola é um ambiente dedicado à educação, ao desenvolvimento pessoal, à convivência e à construção do conhecimento, buscando oferecer uma formação de qualidade para todos os estudantes."},
+
+  {"fator":"estudantil","mensagem":"Os estudantes participam das atividades escolares, desenvolvem conhecimentos e habilidades e constroem sua formação acadêmica e pessoal."},
+
+  {"fator":"formar","mensagem":"A formatura é uma cerimônia que celebra a conclusão de uma etapa de ensino, do Ensino Fundamental ao Ensino Médio. As cerimônias acontecem em dezembro, na quadra da escola."},
+  {"fator":"formado","mensagem":"A formatura é uma cerimônia que celebra a conclusão de uma etapa de ensino, do Ensino Fundamental ao Ensino Médio. As cerimônias acontecem em dezembro, na quadra da escola."},
+  {"fator":"formada","mensagem":"A formatura é uma cerimônia que celebra a conclusão de uma etapa de ensino, do Ensino Fundamental ao Ensino Médio. As cerimônias acontecem em dezembro, na quadra da escola."},
+  {"fator":"formandos","mensagem":"A formatura é uma cerimônia que celebra a conclusão de uma etapa de ensino, do Ensino Fundamental ao Ensino Médio. As cerimônias acontecem em dezembro, na quadra da escola."},
+  {"fator":"formandas","mensagem":"A formatura é uma cerimônia que celebra a conclusão de uma etapa de ensino, do Ensino Fundamental ao Ensino Médio. As cerimônias acontecem em dezembro, na quadra da escola."},
+
+  {"fator":"acontecimento","mensagem":"Os eventos escolares promovem integração, cultura, aprendizagem e participação da comunidade, proporcionando momentos de interação e experiências aos estudantes."},
+  {"fator":"acontecimentos","mensagem":"Os eventos escolares promovem integração, cultura, aprendizagem e participação da comunidade, proporcionando momentos de interação e experiências aos estudantes."},
+
+  {"fator":"avaliacao","mensagem":"As provas são instrumentos de avaliação utilizados para verificar os conhecimentos adquiridos pelos estudantes e acompanhar seu desempenho acadêmico."},
+  {"fator":"avaliacoes","mensagem":"As provas são instrumentos de avaliação utilizados para verificar os conhecimentos adquiridos pelos estudantes e acompanhar seu desempenho acadêmico."},
+  {"fator":"teste","mensagem":"As provas são instrumentos de avaliação utilizados para verificar os conhecimentos adquiridos pelos estudantes e acompanhar seu desempenho acadêmico."},
+  {"fator":"testes","mensagem":"As provas são instrumentos de avaliação utilizados para verificar os conhecimentos adquiridos pelos estudantes e acompanhar seu desempenho acadêmico."},
+  {"fator":"exame","mensagem":"As provas são instrumentos de avaliação utilizados para verificar os conhecimentos adquiridos pelos estudantes e acompanhar seu desempenho acadêmico."},
+  {"fator":"exames","mensagem":"As provas são instrumentos de avaliação utilizados para verificar os conhecimentos adquiridos pelos estudantes e acompanhar seu desempenho acadêmico."},
+
+  {"fator":"avaliar","mensagem":"O AVALIA SESI é uma avaliação institucional que verifica o desempenho dos estudantes em Língua Portuguesa e Matemática, contribuindo para o acompanhamento da aprendizagem."},
+  {"fator":"avaliado","mensagem":"O AVALIA SESI é uma avaliação institucional que verifica o desempenho dos estudantes em Língua Portuguesa e Matemática, contribuindo para o acompanhamento da aprendizagem."},
+  {"fator":"avaliada","mensagem":"O AVALIA SESI é uma avaliação institucional que verifica o desempenho dos estudantes em Língua Portuguesa e Matemática, contribuindo para o acompanhamento da aprendizagem."},
+  {"fator":"avaliados","mensagem":"O AVALIA SESI é uma avaliação institucional que verifica o desempenho dos estudantes em Língua Portuguesa e Matemática, contribuindo para o acompanhamento da aprendizagem."},
+  {"fator":"avaliadas","mensagem":"O AVALIA SESI é uma avaliação institucional que verifica o desempenho dos estudantes em Língua Portuguesa e Matemática, contribuindo para o acompanhamento da aprendizagem."},
+
+  {"fator":"tecnologico","mensagem":"As tecnologias educacionais incluem computadores, projetores, plataformas digitais e outras ferramentas que auxiliam no processo de aprendizagem, tornando as aulas mais dinâmicas e interativas."},
+  {"fator":"tecnologica","mensagem":"As tecnologias educacionais incluem computadores, projetores, plataformas digitais e outras ferramentas que auxiliam no processo de aprendizagem, tornando as aulas mais dinâmicas e interativas."},
+  {"fator":"tecnologicos","mensagem":"As tecnologias educacionais incluem computadores, projetores, plataformas digitais e outras ferramentas que auxiliam no processo de aprendizagem, tornando as aulas mais dinâmicas e interativas."},
+  {"fator":"tecnologicas","mensagem":"As tecnologias educacionais incluem computadores, projetores, plataformas digitais e outras ferramentas que auxiliam no processo de aprendizagem, tornando as aulas mais dinâmicas e interativas."},
+
+  {"fator":"diretora","mensagem":"O diretor é responsável pela gestão geral da instituição, acompanhando seu funcionamento, tomando decisões administrativas e coordenando diferentes setores."},
+  {"fator":"diretoras","mensagem":"O diretor é responsável pela gestão geral da instituição, acompanhando seu funcionamento, tomando decisões administrativas e coordenando diferentes setores."},
+  {"fator":"direcao","mensagem":"O diretor é responsável pela gestão geral da instituição, acompanhando seu funcionamento, tomando decisões administrativas e coordenando diferentes setores."},
+
+  {"fator":"coordenar","mensagem":"A coordenação pedagógica acompanha o trabalho educacional, auxilia os professores e contribui para a organização do ensino e o desenvolvimento dos estudantes."},
+  {"fator":"coordenador","mensagem":"A coordenação pedagógica acompanha o trabalho educacional, auxilia os professores e contribui para a organização do ensino e o desenvolvimento dos estudantes."},
+  {"fator":"coordenadora","mensagem":"A coordenação pedagógica acompanha o trabalho educacional, auxilia os professores e contribui para a organização do ensino e o desenvolvimento dos estudantes."},
+  {"fator":"coordenadores","mensagem":"A coordenação pedagógica acompanha o trabalho educacional, auxilia os professores e contribui para a organização do ensino e o desenvolvimento dos estudantes."},
+  {"fator":"coordenadoras","mensagem":"A coordenação pedagógica acompanha o trabalho educacional, auxilia os professores e contribui para a organização do ensino e o desenvolvimento dos estudantes."},
+
+  {"fator":"secretario","mensagem":"A secretaria escolar é responsável pela organização de documentos, matrículas, registros acadêmicos e outros procedimentos administrativos da instituição."},
+  {"fator":"secretaria","mensagem":"A secretaria escolar é responsável pela organização de documentos, matrículas, registros acadêmicos e outros procedimentos administrativos da instituição."},
+
+  {"fator":"enderecos","mensagem":"Nossa escola está localizada na Rua Antônio Thomaz Pereira, nº 700, no Parque Residencial José Gomes, em Porto Ferreira, São Paulo."},
+  {"fator":"localizacao","mensagem":"Nossa escola está localizada na Rua Antônio Thomaz Pereira, nº 700, no Parque Residencial José Gomes, em Porto Ferreira, São Paulo."},
+  {"fator":"localizar","mensagem":"Nossa escola está localizada na Rua Antônio Thomaz Pereira, nº 700, no Parque Residencial José Gomes, em Porto Ferreira, São Paulo."},
+
+  {"fator":"contatos","mensagem":"Para entrar em contato com nossa escola, você pode utilizar os seguintes canais oficiais: Telefone: (19) 3581-3969. E-mail: ce334@sesisp.org.br. Também é possível consultar o site institucional do SESI."},
+  {"fator":"telefone","mensagem":"Para entrar em contato com nossa escola, você pode utilizar os seguintes canais oficiais: Telefone: (19) 3581-3969. E-mail: ce334@sesisp.org.br. Também é possível consultar o site institucional do SESI."},
+  {"fator":"telefones","mensagem":"Para entrar em contato com nossa escola, você pode utilizar os seguintes canais oficiais: Telefone: (19) 3581-3969. E-mail: ce334@sesisp.org.br. Também é possível consultar o site institucional do SESI."},
+  {"fator":"email","mensagem":"Para entrar em contato com nossa escola, você pode utilizar os seguintes canais oficiais: Telefone: (19) 3581-3969. E-mail: ce334@sesisp.org.br. Também é possível consultar o site institucional do SESI."},
+
+  {"fator":"funcionamento","mensagem":"Os horários de funcionamento e das aulas podem variar conforme a organização escolar. Para consultar os horários atualizados, entre em contato com a secretaria."},
+
+  {"fator":"bibliotecario","mensagem":"A biblioteca é um espaço dedicado à leitura, à pesquisa e à consulta de materiais que auxiliam no aprendizado e no desenvolvimento intelectual dos estudantes."},
+  {"fator":"bibliotecaria","mensagem":"A biblioteca é um espaço dedicado à leitura, à pesquisa e à consulta de materiais que auxiliam no aprendizado e no desenvolvimento intelectual dos estudantes."},
+
+  {"fator":"leitura","mensagem":"Os livros são importantes ferramentas de aprendizagem, pesquisa e desenvolvimento da leitura. Eles podem ser encontrados na biblioteca da escola e utilizados pelos estudantes para ampliar seus conhecimentos."},
+  {"fator":"leituras","mensagem":"Os livros são importantes ferramentas de aprendizagem, pesquisa e desenvolvimento da leitura. Eles podem ser encontrados na biblioteca da escola e utilizados pelos estudantes para ampliar seus conhecimentos."},
+  {"fator":"ler","mensagem":"Os livros são importantes ferramentas de aprendizagem, pesquisa e desenvolvimento da leitura. Eles podem ser encontrados na biblioteca da escola e utilizados pelos estudantes para ampliar seus conhecimentos."},
+
+  {"fator":"aprovado","mensagem":"A aprovação escolar ocorre quando o estudante atende aos critérios acadêmicos estabelecidos pela instituição. Segundo os critérios informados, é necessário obter média superior a 7,0 em todas as matérias e frequência superior a 70%."},
+  {"fator":"aprovada","mensagem":"A aprovação escolar ocorre quando o estudante atende aos critérios acadêmicos estabelecidos pela instituição. Segundo os critérios informados, é necessário obter média superior a 7,0 em todas as matérias e frequência superior a 70%."},
+  {"fator":"aprovados","mensagem":"A aprovação escolar ocorre quando o estudante atende aos critérios acadêmicos estabelecidos pela instituição. Segundo os critérios informados, é necessário obter média superior a 7,0 em todas as matérias e frequência superior a 70%."},
+  {"fator":"aprovadas","mensagem":"A aprovação escolar ocorre quando o estudante atende aos critérios acadêmicos estabelecidos pela instituição. Segundo os critérios informados, é necessário obter média superior a 7,0 em todas as matérias e frequência superior a 70%."},
+  {"fator":"aprovar","mensagem":"A aprovação escolar ocorre quando o estudante atende aos critérios acadêmicos estabelecidos pela instituição. Segundo os critérios informados, é necessário obter média superior a 7,0 em todas as matérias e frequência superior a 70%."},
+
+  {"fator":"atividade","mensagem":"As tarefas escolares complementam as aulas e ajudam os estudantes a praticar e fixar os conteúdos aprendidos, contribuindo para o desenvolvimento da autonomia e da responsabilidade."},
+  {"fator":"atividades","mensagem":"As tarefas escolares complementam as aulas e ajudam os estudantes a praticar e fixar os conteúdos aprendidos, contribuindo para o desenvolvimento da autonomia e da responsabilidade."},
+  {"fator":"exercicio","mensagem":"As tarefas escolares complementam as aulas e ajudam os estudantes a praticar e fixar os conteúdos aprendidos, contribuindo para o desenvolvimento da autonomia e da responsabilidade."},
+  {"fator":"exercicios","mensagem":"As tarefas escolares complementam as aulas e ajudam os estudantes a praticar e fixar os conteúdos aprendidos, contribuindo para o desenvolvimento da autonomia e da responsabilidade."},
+
+  {"fator":"esportiva","mensagem":"A quadra esportiva é um espaço destinado à prática de atividades físicas, esportes e outras atividades escolares, incentivando a saúde, a integração e o trabalho em equipe."},
+  {"fator":"esportivas","mensagem":"A quadra esportiva é um espaço destinado à prática de atividades físicas, esportes e outras atividades escolares, incentivando a saúde, a integração e o trabalho em equipe."},
+  {"fator":"educacao","mensagem":"A quadra esportiva é um espaço destinado à prática de atividades físicas, esportes e outras atividades escolares, incentivando a saúde, a integração e o trabalho em equipe."},
+  {"fator":"fisica","mensagem":"A quadra esportiva é um espaço destinado à prática de atividades físicas, esportes e outras atividades escolares, incentivando a saúde, a integração e o trabalho em equipe."},
+
+  {"fator":"alimentacao","mensagem":"A alimentação escolar contribui para o bem-estar e a disposição dos estudantes durante o período de aulas. As refeições são preparadas com atenção por uma equipe especializada em nutrição."},
+  {"fator":"refeicao","mensagem":"A alimentação escolar contribui para o bem-estar e a disposição dos estudantes durante o período de aulas. As refeições são preparadas com atenção por uma equipe especializada em nutrição."},
+  {"fator":"refeicoes","mensagem":"A alimentação escolar contribui para o bem-estar e a disposição dos estudantes durante o período de aulas. As refeições são preparadas com atenção por uma equipe especializada em nutrição."},
+  {"fator":"merenda","mensagem":"O lanche escolar é uma refeição realizada durante o período de aulas. Ele pode incluir opções saudáveis e balanceadas, de acordo com as orientações nutricionais da instituição."},
+
+  {"fator":"acessivel","mensagem":"A acessibilidade busca garantir que todos possam utilizar os espaços e participar das atividades escolares com autonomia, segurança e igualdade de oportunidades."},
+  {"fator":"acessiveis","mensagem":"A acessibilidade busca garantir que todos possam utilizar os espaços e participar das atividades escolares com autonomia, segurança e igualdade de oportunidades."},
+
+  {"fator":"competicao","mensagem":"As olimpíadas escolares são competições que estimulam o conhecimento, o raciocínio e o desenvolvimento acadêmico dos estudantes. Nossa escola participa de atividades que abrangem áreas como Matemática, Ciências e História."},
+  {"fator":"competicoes","mensagem":"As olimpíadas escolares são competições que estimulam o conhecimento, o raciocínio e o desenvolvimento acadêmico dos estudantes. Nossa escola participa de atividades que abrangem áreas como Matemática, Ciências e História."},
+
+  {"fator":"intimidacao","mensagem":"O bullying é uma forma de violência caracterizada por atitudes repetitivas de intimidação ou humilhação. Nossa escola repudia essas práticas e busca promover um ambiente seguro e respeitoso, incentivando a empatia e a convivência saudável entre os estudantes."},
+  {"fator":"agressao","mensagem":"O bullying é uma forma de violência caracterizada por atitudes repetitivas de intimidação ou humilhação. Nossa escola repudia essas práticas e busca promover um ambiente seguro e respeitoso, incentivando a empatia e a convivência saudável entre os estudantes."},
+  {"fator":"agressoes","mensagem":"O bullying é uma forma de violência caracterizada por atitudes repetitivas de intimidação ou humilhação. Nossa escola repudia essas práticas e busca promover um ambiente seguro e respeitoso, incentivando a empatia e a convivência saudável entre os estudantes."},
+
+  {"fator":"sugerir","mensagem":"Sua opinião é importante! As sugestões dos estudantes podem contribuir para melhorar o ambiente escolar. Procure a coordenação ou a secretaria para compartilhar sua ideia."},
+
+  {"fator":"mae","mensagem":"Os pais desempenham um papel importante na vida escolar, acompanhando o aprendizado, participando de reuniões e contribuindo para a formação dos estudantes."},
+  {"fator":"maes","mensagem":"Os pais desempenham um papel importante na vida escolar, acompanhando o aprendizado, participando de reuniões e contribuindo para a formação dos estudantes."},
+
+  {"fator":"familiar","mensagem":"A família é uma importante parceira da escola no processo de aprendizagem e desenvolvimento dos estudantes, contribuindo para sua formação pessoal e acadêmica."},
+
+  {"fator":"excursao","mensagem":"Os passeios escolares são atividades educativas realizadas fora da escola, proporcionando novas experiências, conhecimentos e oportunidades de aprendizagem."},
+  {"fator":"excursões","mensagem":"Os passeios escolares são atividades educativas realizadas fora da escola, proporcionando novas experiências, conhecimentos e oportunidades de aprendizagem."},
+  {"fator":"viagem","mensagem":"Os passeios escolares são atividades educativas realizadas fora da escola, proporcionando novas experiências, conhecimentos e oportunidades de aprendizagem."},
+  {"fator":"viagens","mensagem":"Os passeios escolares são atividades educativas realizadas fora da escola, proporcionando novas experiências, conhecimentos e oportunidades de aprendizagem."},
+
+  {"fator":"esportivo","mensagem":"A prática esportiva contribui para o desenvolvimento de habilidades motoras, cooperação, disciplina e trabalho em equipe, além de incentivar hábitos saudáveis."},
+  {"fator":"esportivos","mensagem":"A prática esportiva contribui para o desenvolvimento de habilidades motoras, cooperação, disciplina e trabalho em equipe, além de incentivar hábitos saudáveis."},
+
+  {"fator":"certificado","mensagem":"O diploma é um documento que certifica oficialmente a conclusão de determinada etapa de ensino ou formação acadêmica."},
+  {"fator":"certificados","mensagem":"O diploma é um documento que certifica oficialmente a conclusão de determinada etapa de ensino ou formação acadêmica."},
+  {"fator":"certificacao","mensagem":"O diploma é um documento que certifica oficialmente a conclusão de determinada etapa de ensino ou formação acadêmica."}
 ]
